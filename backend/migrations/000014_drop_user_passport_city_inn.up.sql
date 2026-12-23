@@ -1,0 +1,4 @@
+ALTER TABLE users
+    DROP COLUMN IF EXISTS city,
+    DROP COLUMN IF EXISTS passport,
+    DROP COLUMN IF EXISTS inn;

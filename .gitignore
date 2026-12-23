@@ -1,0 +1,35 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+deploy.env
+deploy.env.*
+!deploy.env.example
+*.pem
+*.key
+
+# Runtime data, original lot documents and local reports
+/backend/data/
+/lots/
+/output/
+/tmp/
+*.dump
+*.backup
+*.sql.gz
+*.log
+
+# Build outputs and dependencies
+/backend/bin/
+/frontend/node_modules/
+/frontend/dist/
+/.deploy-build/
+*.exe
+*.test
+coverage.out
+
+# Personal workspace and OS files
+.DS_Store
+*.code-workspace
+.idea/
+.vscode/

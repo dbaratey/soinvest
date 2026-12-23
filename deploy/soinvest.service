@@ -1,0 +1,21 @@
+[Unit]
+Description=SoInvest API
+After=network.target postgresql.service docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/soinvest
+EnvironmentFile=/opt/soinvest/.env
+ExecStart=/opt/soinvest/bin/soinvest-api
+Restart=on-failure
+RestartSec=3
+LimitNOFILE=65535
+NoNewPrivileges=true
+PrivateTmp=true
+# Раскомментируйте и создайте пользователя при необходимости:
+# User=soinvest
+# Group=soinvest
+
+[Install]
+WantedBy=multi-user.target
