@@ -32,8 +32,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-go@v7
         with:
-          go-version-file: backend/go.mod
-          go-version-file-latest-patch: true
+          go-version: '1.24.x'
           cache-dependency-path: backend/go.sum
       - name: Check public repository contents
         run: python3 scripts/check-public-tree.py
